@@ -1,0 +1,1 @@
+This app is a portfolio that shows the project title and description, allows you to add new projects, and has a search functionality to allow you to lookup projects by title.
